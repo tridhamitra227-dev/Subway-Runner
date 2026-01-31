@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Subway Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light">
+
+  <!-- ===== UI PANEL ===== -->
+  <div id="ui">
+    <h1>Subway Runner</h1>
+
+    <!-- SCORE SECTION -->
+    <p>Score: <span id="score">0</span></p>
+    <p>Coins: <span id="coins">0</span></p>
+    <p>Max Coins: <span id="maxCoins">0</span></p>
+    <p>High Score: <span id="highScore">0</span></p>
+
+    <!-- THEME TOGGLE -->
+    <div class="mode-toggle">
+      <span>🌞</span>
+      <label class="switch">
+        <input type="checkbox" id="themeToggle">
+        <span class="slider"></span>
+      </label>
+      <span>🌙</span>
+    </div>
+
+    <!-- INSTRUCTIONS -->
+    <div id="instructions">
+      <h3>How to Play</h3>
+      <ul>
+        <li>⬅️ Arrow Left – Move Left</li>
+        <li>➡️ Arrow Right – Move Right</li>
+        <li>⬆️ Arrow Up – Jump (over cars)</li>
+        <li>⬇️ Arrow Down – Slide (under trucks)</li>
+      </ul>
+    </div>
+
+    <!-- START BUTTON -->
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <!-- ===== GAME CANVAS ===== -->
+  <canvas id="game" width="400" height="600"></canvas>
+
+  <!-- ===== AUDIO ===== -->
+  <audio id="bgMusic" src="bg.mp3" loop></audio>
+  <audio id="jumpSound" src="jump.mp3"></audio>
+  <audio id="crashSound" src="crash.mp3"></audio>
+
+  <!-- ===== GAME SCRIPT ===== -->
+  <script src="game.js"></script>
+
+</body>
+</html>
